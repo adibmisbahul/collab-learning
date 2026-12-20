@@ -11,6 +11,7 @@ function App() {
     <>
       <h1>adib misbahul ulum</h1>
       <h1>imam firdaus viar prasetyo</h1>
+      <h1>sulthan daffa nugraha</h1>
     </>
   );
 }
