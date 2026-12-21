@@ -5,7 +5,7 @@ import "./App.css";
 function App() {
   return (
     <Routes>
-      <Route path="/" element=<Login/> />
+      <Route path="/" element={<Login/>} />
     </Routes>
   );
 }

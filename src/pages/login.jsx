@@ -38,7 +38,7 @@ export default function Login({
       setErrors({
         form:
           error?.message ||
-          "Email atau kata sandi tidak cocok. Periksa lagi lalu coba masuk.",
+          "Email atau kata sandi tidak cocok. Periksa lagi lalu coba masuk."
       });
     } finally {
       setLoading(false);
