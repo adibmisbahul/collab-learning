@@ -1,12 +1,12 @@
-import { useState } from "react";
-import { Route , Router } from "react-router-dom";
+import { Route, Routes } from "react-router-dom";
+import Login from "./pages/login";
 import "./App.css";
 
 function App() {
   return (
-    <Router>
-
-    </Router>
+    <Routes>
+      <Route path="/" element=<Login/> />
+    </Routes>
   );
 }
 
