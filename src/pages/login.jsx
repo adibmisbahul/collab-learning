@@ -33,7 +33,7 @@ export default function Login({
 
     setLoading(true);
     try {
-      await onSubmit({ email: email.trim(), password, remember });
+      await onSubmit({ email: email.trim(), password, remember });  
     } catch (error) {
       setErrors({
         form:
