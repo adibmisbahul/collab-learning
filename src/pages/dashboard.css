@@ -1,0 +1,345 @@
+.dashboard-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  background-color: #0b0f17;
+  color: #f1f5f9;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.dashboard-page,
+.dashboard-page * {
+  box-sizing: border-box;
+}
+
+/* Sidebar */
+.dashboard-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  background-color: #111622;
+  border-right: 1px solid #1e293b;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dashboard-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #f8fafc;
+  padding: 0 8px;
+}
+
+.dashboard-brand::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 50% 50% 50% 4px;
+  background-color: #4c8ef7;
+  flex-shrink: 0;
+}
+
+.dashboard-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.dashboard-nav-item {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 0.92rem;
+  text-align: left;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.dashboard-nav-item:hover {
+  background-color: #182132;
+  color: #f1f5f9;
+}
+
+.dashboard-nav-item.active {
+  background-color: rgba(76, 142, 247, 0.16);
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+.dashboard-logout-btn {
+  padding: 10px 12px;
+  border: 1px solid #243044;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #cbd5e1;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.dashboard-logout-btn:hover {
+  background-color: #182132;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+/* Area Utama */
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.dashboard-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dashboard-title {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #f8fafc;
+}
+
+.dashboard-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* Kartu Statistik */
+.dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.dashboard-stat-card {
+  background-color: #111622;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.dashboard-stat-title {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #94a3b8;
+}
+
+.dashboard-stat-value {
+  margin: 10px 0 6px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.dashboard-stat-note {
+  font-size: 0.82rem;
+  color: #60a5fa;
+}
+
+/* Panel Tabel & Filter */
+.dashboard-panel {
+  background-color: #111622;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.dashboard-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.dashboard-panel-header h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.dashboard-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dashboard-filter-btn {
+  padding: 6px 14px;
+  border: 1px solid #243044;
+  border-radius: 999px;
+  background-color: #0b0f17;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 0.84rem;
+  text-transform: capitalize;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.dashboard-filter-btn:hover {
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+.dashboard-filter-btn.active {
+  background-color: #4c8ef7;
+  border-color: #4c8ef7;
+  color: #0b0f17;
+  font-weight: 600;
+}
+
+.dashboard-table-wrap {
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #1e293b;
+  font-size: 0.92rem;
+}
+
+.dashboard-table th {
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+
+.dashboard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.dashboard-table tbody tr:hover {
+  background-color: rgba(24, 33, 50, 0.55);
+}
+
+.dashboard-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.dashboard-badge.status-selesai {
+  background-color: rgba(34, 197, 94, 0.14);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.28);
+}
+
+.dashboard-badge.status-aktif {
+  background-color: rgba(76, 142, 247, 0.16);
+  color: #60a5fa;
+  border: 1px solid rgba(76, 142, 247, 0.3);
+}
+
+.dashboard-badge.status-tertunda {
+  background-color: rgba(245, 158, 11, 0.14);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.28);
+}
+
+.dashboard-state-message {
+  padding: 28px 16px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+/* Responsif layar kecil */
+@media (max-width: 768px) {
+  .dashboard-page {
+    flex-direction: column;
+  }
+
+  .dashboard-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #1e293b;
+  }
+
+  .dashboard-main {
+    padding: 20px 16px;
+  }
+}
+
+/* Tampilan Tab Tugas Tim */
+.dashboard-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.dashboard-team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.dashboard-team-header h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.dashboard-task-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dashboard-task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  background-color: #0b0f17;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  text-align: left;
+}
