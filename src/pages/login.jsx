@@ -3,10 +3,7 @@ import "./Login.css";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export default function Login({
-  appName = "Kiln",
-  onSubmit = async () => {},
-}) {
+export default function Login({ appName = "Kiln", onSubmit = async () => {} }) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [remember, setRemember] = useState(true);
@@ -33,12 +30,12 @@ export default function Login({
 
     setLoading(true);
     try {
-      await onSubmit({ email: email.trim(), password, remember });  
+      await onSubmit({ email: email.trim(), password, remember });
     } catch (error) {
       setErrors({
         form:
           error?.message ||
-          "Email atau kata sandi tidak cocok. Periksa lagi lalu coba masuk."
+          "Email atau kata sandi tidak cocok. Periksa lagi lalu coba masuk.",
       });
     } finally {
       setLoading(false);
@@ -56,7 +53,9 @@ export default function Login({
         <h1 id="login-title" className="card__title">
           Masuk ke akun Anda
         </h1>
-        <p className="card__lead">Gunakan email dan kata sandi yang terdaftar.</p>
+        <p className="card__lead">
+          Gunakan email dan kata sandi yang terdaftar.
+        </p>
 
         <form className="form" onSubmit={handleSubmit} noValidate>
           {errors.form && (
@@ -107,7 +106,9 @@ export default function Login({
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 aria-invalid={Boolean(errors.password)}
-                aria-describedby={errors.password ? "password-error" : undefined}
+                aria-describedby={
+                  errors.password ? "password-error" : undefined
+                }
               />
               <button
                 type="button"
@@ -147,7 +148,10 @@ export default function Login({
         </form>
 
         <p className="card__switch">
-          Belum punya akun? <a className="link" href="/daftar">Daftar</a>
+          Belum punya akun?{" "}
+          <a className="link" href="/register">
+            Daftar
+          </a>
         </p>
       </section>
     </main>
