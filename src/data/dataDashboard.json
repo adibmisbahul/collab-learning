@@ -1,0 +1,37 @@
+{
+  "user":{
+    "name": "Adib",
+    "role": "Ketua"
+  },
+  "stats": [
+    { "id": 1, "title": "Total Tugas", "value": 4, "note": "Proyek Kiln"},
+    { "id": 2, "title": "Sedang Dikerjakan", "value": 2, "note": "Progress Tim"},
+    { "id": 3, "title": "Selesai", "value": 2, "note": "50% Tercapai"}
+  ],
+  "activities": [
+    {
+      "id": 101,
+      "task": "Desain dan logika halaman Login Kiln",
+      "owner": "Adib",
+      "status": "selesai"
+    },
+    {
+      "id": 102,
+      "task": "Setup repository GitHub",
+      "owner": "Adib",
+      "status": "selesai"
+    },
+    {
+      "id": 103,
+      "task": "Buat Halaman Register",
+      "owner": "Imam",
+      "status": "aktif"
+    },
+    {
+      "id": 104,
+      "task": "Bangun Tampilan Dashboard",
+      "owner": "Dapoel",
+      "status": "aktif"
+    }
+  ]
+}
